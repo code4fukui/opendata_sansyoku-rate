@@ -1,17 +1,36 @@
 # opendata_sansyoku-rate
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-A dashboard for tracking the "self-sufficient food rate" in Kamiyama, Tokushima, Japan.
+産食率ダッシュボード
 
-## Demo
-[Sansyoku Rate Dashboard](https://code4fukui.github.io/opendata_sansyoku-rate/)
+**Live demo**: https://code4fukui.github.io/opendata_sansyoku-rate/
 
 ## Features
-- Visualizes the historical "self-sufficient food rate" data for Kamiyama, Tokushima
-- Uses open data from the Food Hub Project Kamiyama
 
-## Data / API
-The data is sourced from the [Food Hub Project website](http://foodhub.co.jp/eat/self_sufficient/) and is available as a [CSV file on GitHub](https://code4fukui.github.io/opendata-sansyoku-rate/sansyoku-rate_kamiyama_kamaya.csv).
+- Data visualization
+- CSV data parsing
+
+## Technology Stack
+
+**Browser modules (ES imports):**
+
+- [`CSV.js`](https://js.sabae.cc/CSV.js)
+- [`DateTime.js`](https://js.sabae.cc/DateTime.js)
+- [`Num.js`](https://js.sabae.cc/Num.js)
+
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/opendata_sansyoku-rate/
+
+## Data Sources
+
+- DATA: 産食率と献立 | Food Hub Project 神山 | 地産地食 Farm Local, Eat Local → GitHub → CSV
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
